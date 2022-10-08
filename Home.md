@@ -1,4 +1,4 @@
-**1.3+ OUTDATED!!!**
+**1.3.+ OUTDATED!!!**
 
 ## Welcome
 Welcome to the AnvilAPI wiki!
