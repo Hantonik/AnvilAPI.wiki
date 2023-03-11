@@ -1,5 +1,5 @@
 ## Welcome
-Welcome to the AnvilAPI wiki!
+Welcome to the **AnvilAPI** wiki!
 
 Here you will find instructions on how to create anvil recipes.
 
