@@ -1,3 +1,5 @@
+# **This page requires a thorough rewrite! Not everything here is up-to-date!**
+
 ## Welcome
 Welcome to the **AnvilAPI** wiki!
 
