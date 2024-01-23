@@ -1,7 +1,7 @@
 # AnvilAPI Wiki
 
 ## Welcome
-This wiki aims to demonstrate how to use the AnvilAPI mod features. This wiki is divided into 2 sections: the [[Usage in Modpack|Modpack-Getting-Started]] section, designed to demonstrate how to manage anvil recipes primarily through datapacks, and the [[Usage as Mod dependency|Mod-Getting-Started]] section that shows how to utilize this mod's functions to manage anvil recipes from your own mod's code.
+This wiki aims to demonstrate how to use the AnvilAPI mod features. This wiki is divided into 2 sections: the [[Usage in Modpack|Modpack-Getting-Started]] section, designed to demonstrate how to manage anvil recipes primarily through datapacks, and the [[Usage as mod dependency|Mod-Getting-Started]] section that shows how to utilize this mod's functions to manage anvil recipes from your own mod's code.
 
 ## Start here
 

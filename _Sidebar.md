@@ -15,7 +15,7 @@
    * [[REI Integration|Modpack-Rei-Integration]]
    * [[CraftTweaker Scripts|Modpack-CraftTweaker-Integration]]
 
-### Usage as Mod dependency:
+### Usage as mod dependency:
 1. Setup:
    * [[Getting started|Mod-Getting-Started]]
 2. [[Add custom recipes|Mod-Add-Recipes]]:
