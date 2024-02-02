@@ -7,13 +7,13 @@
    * [[Create basic recipe|Usage-in-Modpack#create-basic-recipe]]
    * [[Create repair recipe|Usage-in-Modpack#create-repair-recipe]]
 3. [[Disable vanilla recipes|Usage-in-Modpack#disable-existing-recipes]]:
-   * [[Disable repair recipe|Usage-in-Modpack#Disable-Repair]]
-   * [[Disable repair item|Usage-in-Modpack#Disable-Repair-Item]]
-   * [[Disable enchantment recipe|Usage-in-Modpack#Disable-Enchantment]]
-4. [[Integrations|Usage-in-Modpack#Integrations]]:
-   * [[JEI Integration|Usage-in-Modpack#Jei-Integration]]
-   * [[REI Integration|Usage-in-Modpack#Rei-Integration]]
-   * [[CraftTweaker Integration|Usage-in-Modpack#CraftTweaker-Integration]]
+   * [[Disable repair recipe|Usage-in-Modpack#disable-repair-recipe]]
+   * [[Disable repair item|Usage-in-Modpack#disable-repair-item]]
+   * [[Disable enchantment recipe|Usage-in-Modpack#disable-enchantment-recipe]]
+4. [[Integrations|Usage-in-Modpack#integrations]]:
+   * [[JEI Integration|Usage-in-Modpack#jei-integration]]
+   * [[REI Integration|Usage-in-Modpack#rei-integration]]
+   * [[CraftTweaker Integration|Usage-in-Modpack#crafttweaker-integration]]
 
 ### Usage as mod dependency:
 1. Getting started:
