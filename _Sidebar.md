@@ -2,11 +2,11 @@
 
 ### Usage in Modpack:
 1. Getting started:
-   * [[Setup|Usage-in-Modpack#Setup]]
-2. [[Add custom recipes|Usage-in-Modpack#Add-Recipes]]:
-   * [[Anvil basic recipes|Usage-in-Modpack#Basic-Recipes]]
-   * [[Anvil repair recipes|Usage-in-Modpack#Repair-Recipes]]
-3. [[Disable vanilla recipes|Usage-in-Modpack#Disable-Recipes]]:
+   * [[Setup|Usage-in-Modpack#setup]]
+2. [[Create custom recipes|Usage-in-Modpack#create-custom-recipes]]:
+   * [[Anvil basic recipes|Usage-in-Modpack#create-basic-recipe]]
+   * [[Anvil repair recipes|Usage-in-Modpack#create-repair-recipe]]
+3. [[Disable vanilla recipes|Usage-in-Modpack#disable-existing-recipes]]:
    * [[Disable repair recipe|Usage-in-Modpack#Disable-Repair]]
    * [[Disable repair item|Usage-in-Modpack#Disable-Repair-Item]]
    * [[Disable enchantment recipe|Usage-in-Modpack#Disable-Enchantment]]
