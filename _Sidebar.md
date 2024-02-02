@@ -1,8 +1,8 @@
 ## [[AnvilAPI Wiki|Home]]
 
 ### Usage in Modpack:
-1. Setup:
-   * [[Getting started|Modpack-Getting-Started]]
+1. Getting started:
+   * [[Setup|Modpack-Setup]]
 2. [[Add custom recipes|Modpack-Add-Recipes]]:
    * [[Anvil basic recipes|Modpack-Basic-Recipes]]
    * [[Anvil repair recipes|Modpack-Repair-Recipes]]
@@ -16,8 +16,8 @@
    * [[CraftTweaker Scripts|Modpack-CraftTweaker-Integration]]
 
 ### Usage as mod dependency:
-1. Setup:
-   * [[Getting started|Mod-Getting-Started]]
+1. Getting started:
+   * [[Setup|Mod-Setup]]
 2. [[Add custom recipes|Mod-Add-Recipes]]:
    * [[Anvil basic recipes|Mod-Basic-Recipes]]
    * [[Anvil repair recipes|Mod-Repair-Recipes]]
