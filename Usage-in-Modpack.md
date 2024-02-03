@@ -293,7 +293,7 @@ Example:
 
 Here, we're disabling the enchanting recipe for an iron chestplate with a fire protection enchantment.
 
-#### Combination recipe
+#### Enchantment combination recipe
 If you desire to disable the recipe for combining specific enchantments, you can utilize this option as demonstrated in the following example:
 
 ```json
