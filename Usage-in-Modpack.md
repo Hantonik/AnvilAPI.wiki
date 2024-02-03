@@ -342,3 +342,12 @@ Here, we are disabling the recipe for combining two enchanted books with Protect
 
 ## Integrations
 **TODO**
+
+### JEI integration
+**TODO**
+
+### REI integration
+**TODO**
+
+### CraftTweaker integration
+**TODO**
